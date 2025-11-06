@@ -1,0 +1,287 @@
+-- Merging decision tree log ---
+manifest
+ADDED from /Users/youngvictorjoseph/kilimahub-android/app/src/main/AndroidManifest.xml:1:1-22:12
+INJECTED from /Users/youngvictorjoseph/kilimahub-android/app/src/main/AndroidManifest.xml:1:1-22:12
+INJECTED from /Users/youngvictorjoseph/kilimahub-android/app/src/main/AndroidManifest.xml:1:1-22:12
+INJECTED from /Users/youngvictorjoseph/kilimahub-android/app/src/main/AndroidManifest.xml:1:1-22:12
+MERGED from [androidx.databinding:viewbinding:8.7.2] /Users/youngvictorjoseph/.gradle/caches/8.9/transforms/45d6324915b6a8565cd83080c8cb83c4/transformed/viewbinding-8.7.2/AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.android.material:material:1.12.0] /Users/youngvictorjoseph/.gradle/caches/8.9/transforms/6b04817af137b7b1f134fe9f711c24c7/transformed/material-1.12.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.appcompat:appcompat-resources:1.7.0] /Users/youngvictorjoseph/.gradle/caches/8.9/transforms/d791595e2cdcdb0282511f978a175c89/transformed/appcompat-resources-1.7.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.constraintlayout:constraintlayout:2.0.1] /Users/youngvictorjoseph/.gradle/caches/8.9/transforms/a5cf80fdb2b75a8cf4982b137d7fcfc2/transformed/constraintlayout-2.0.1/AndroidManifest.xml:2:1-11:12
+MERGED from [androidx.appcompat:appcompat:1.7.0] /Users/youngvictorjoseph/.gradle/caches/8.9/transforms/8b5eceb36d8ca0f18a6f552c2dc1b6ea/transformed/appcompat-1.7.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.emoji2:emoji2-views-helper:1.3.0] /Users/youngvictorjoseph/.gradle/caches/8.9/transforms/4a35b959c60bb63779f9f19ea5affdca/transformed/emoji2-views-helper-1.3.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.emoji2:emoji2:1.3.0] /Users/youngvictorjoseph/.gradle/caches/8.9/transforms/fa1c097aadb4e7b8d1a5c901a94a98a9/transformed/emoji2-1.3.0/AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.viewpager2:viewpager2:1.0.0] /Users/youngvictorjoseph/.gradle/caches/8.9/transforms/616db1017c4e6cb46f7ca2f21c7a817e/transformed/viewpager2-1.0.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.fragment:fragment:1.5.4] /Users/youngvictorjoseph/.gradle/caches/8.9/transforms/7b6109d95a51cd0158ce549373e6e4fd/transformed/fragment-1.5.4/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.activity:activity:1.8.0] /Users/youngvictorjoseph/.gradle/caches/8.9/transforms/d5da08321113ea2f771fcca0b95814d8/transformed/activity-1.8.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] /Users/youngvictorjoseph/.gradle/caches/8.9/transforms/8eb7b15ed736b36492a9d51e75cd4322/transformed/drawerlayout-1.1.1/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] /Users/youngvictorjoseph/.gradle/caches/8.9/transforms/55621cd90799cab2869004b7aa2a28eb/transformed/coordinatorlayout-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.transition:transition:1.5.0] /Users/youngvictorjoseph/.gradle/caches/8.9/transforms/bf8787d7c060da1ba931d1fa6c582ab1/transformed/transition-1.5.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] /Users/youngvictorjoseph/.gradle/caches/8.9/transforms/910e5be15a71d6a230c50220316620bf/transformed/dynamicanimation-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] /Users/youngvictorjoseph/.gradle/caches/8.9/transforms/5754a84092be85076b4f2328126e0408/transformed/vectordrawable-animated-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] /Users/youngvictorjoseph/.gradle/caches/8.9/transforms/8f04415bd0addb9e57826cc81adaad27/transformed/vectordrawable-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] /Users/youngvictorjoseph/.gradle/caches/8.9/transforms/e365c51d9ce0cc5dbe5cd9928b3417dc/transformed/legacy-support-core-utils-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.loader:loader:1.0.0] /Users/youngvictorjoseph/.gradle/caches/8.9/transforms/2024fbf3de4f9addb48a49e4d679b626/transformed/loader-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.viewpager:viewpager:1.0.0] /Users/youngvictorjoseph/.gradle/caches/8.9/transforms/ed15e255688ff8f60a98ea6f974d80ef/transformed/viewpager-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.recyclerview:recyclerview:1.1.0] /Users/youngvictorjoseph/.gradle/caches/8.9/transforms/098cd7e9d3c6e6d893af6a07d79bf120/transformed/recyclerview-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.customview:customview:1.1.0] /Users/youngvictorjoseph/.gradle/caches/8.9/transforms/333b8d1fa265c4a2afa4e0f79975faf2/transformed/customview-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.core:core:1.13.1] /Users/youngvictorjoseph/.gradle/caches/8.9/transforms/5c7e44742eb9956c4a35397f9a431609/transformed/core-1.13.1/AndroidManifest.xml:17:1-30:12
+MERGED from [androidx.savedstate:savedstate:1.2.1] /Users/youngvictorjoseph/.gradle/caches/8.9/transforms/6867e7f5e2c2248cfceb4de66bae863b/transformed/savedstate-1.2.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.6.2] /Users/youngvictorjoseph/.gradle/caches/8.9/transforms/42c6e0479aa0d1c465fcd8e0c043ea5b/transformed/lifecycle-livedata-2.6.2/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.6.2] /Users/youngvictorjoseph/.gradle/caches/8.9/transforms/07e5c9e49bc323ae4e181c05cfc791c9/transformed/lifecycle-viewmodel-2.6.2/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] /Users/youngvictorjoseph/.gradle/caches/8.9/transforms/c724260fd72577417350b0020eb9c761/transformed/lifecycle-process-2.6.2/AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.6.2] /Users/youngvictorjoseph/.gradle/caches/8.9/transforms/24da264773a199761a9c2676884c9905/transformed/lifecycle-livedata-core-2.6.2/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.6.2] /Users/youngvictorjoseph/.gradle/caches/8.9/transforms/9ab04d5be89867d935555d5464ded6ae/transformed/lifecycle-runtime-2.6.2/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.6.2] /Users/youngvictorjoseph/.gradle/caches/8.9/transforms/47e25105f52098a968666934e8c5632b/transformed/lifecycle-viewmodel-savedstate-2.6.2/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.core:core-ktx:1.13.1] /Users/youngvictorjoseph/.gradle/caches/8.9/transforms/f7e3b9c3fdeb61ccf95cfc35d2f0e52b/transformed/core-ktx-1.13.1/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.annotation:annotation-experimental:1.4.0] /Users/youngvictorjoseph/.gradle/caches/8.9/transforms/03033e1b0db876100e66745cee6a9be8/transformed/annotation-experimental-1.4.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] /Users/youngvictorjoseph/.gradle/caches/8.9/transforms/d868e7fbe04bf6694ccba0a9f0a7bdc0/transformed/cursoradapter-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/youngvictorjoseph/.gradle/caches/8.9/transforms/3d24f32ed37e6190a67cd7ddc67da3ac/transformed/profileinstaller-1.3.1/AndroidManifest.xml:17:1-55:12
+MERGED from [androidx.cardview:cardview:1.0.0] /Users/youngvictorjoseph/.gradle/caches/8.9/transforms/bdb7d5ea514636365a878d272beadd39/transformed/cardview-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.interpolator:interpolator:1.0.0] /Users/youngvictorjoseph/.gradle/caches/8.9/transforms/94f5b2764706082ecb519062ed4a31d7/transformed/interpolator-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/youngvictorjoseph/.gradle/caches/8.9/transforms/b8ea1d1698d16ad644ff5eaa128b7b81/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:17:1-27:12
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/youngvictorjoseph/.gradle/caches/8.9/transforms/095ada3f495d72ed061e879ee87e3a51/transformed/startup-runtime-1.1.1/AndroidManifest.xml:17:1-33:12
+MERGED from [androidx.tracing:tracing:1.0.0] /Users/youngvictorjoseph/.gradle/caches/8.9/transforms/bc5f117fbbb1d16d6d0eaa7475c2b56f/transformed/tracing-1.0.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /Users/youngvictorjoseph/.gradle/caches/8.9/transforms/3712571d65d64e1eb87ee7e905575a66/transformed/core-runtime-2.2.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.documentfile:documentfile:1.0.0] /Users/youngvictorjoseph/.gradle/caches/8.9/transforms/1d112b66492cfe67c04789b5f0ac5722/transformed/documentfile-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] /Users/youngvictorjoseph/.gradle/caches/8.9/transforms/7f61d299550bc73fcac552beadf2cbca/transformed/localbroadcastmanager-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.print:print:1.0.0] /Users/youngvictorjoseph/.gradle/caches/8.9/transforms/aadcfd977ad5216ea0cf771ea3a94f82/transformed/print-1.0.0/AndroidManifest.xml:17:1-22:12
+	package
+		INJECTED from /Users/youngvictorjoseph/kilimahub-android/app/src/main/AndroidManifest.xml
+	android:versionName
+		INJECTED from /Users/youngvictorjoseph/kilimahub-android/app/src/main/AndroidManifest.xml
+	android:versionCode
+		INJECTED from /Users/youngvictorjoseph/kilimahub-android/app/src/main/AndroidManifest.xml
+	xmlns:android
+		ADDED from /Users/youngvictorjoseph/kilimahub-android/app/src/main/AndroidManifest.xml:1:11-69
+uses-permission#android.permission.INTERNET
+ADDED from /Users/youngvictorjoseph/kilimahub-android/app/src/main/AndroidManifest.xml:5:3-64
+	android:name
+		ADDED from /Users/youngvictorjoseph/kilimahub-android/app/src/main/AndroidManifest.xml:5:20-62
+application
+ADDED from /Users/youngvictorjoseph/kilimahub-android/app/src/main/AndroidManifest.xml:7:3-21:17
+INJECTED from /Users/youngvictorjoseph/kilimahub-android/app/src/main/AndroidManifest.xml:7:3-21:17
+MERGED from [com.google.android.material:material:1.12.0] /Users/youngvictorjoseph/.gradle/caches/8.9/transforms/6b04817af137b7b1f134fe9f711c24c7/transformed/material-1.12.0/AndroidManifest.xml:22:5-20
+MERGED from [com.google.android.material:material:1.12.0] /Users/youngvictorjoseph/.gradle/caches/8.9/transforms/6b04817af137b7b1f134fe9f711c24c7/transformed/material-1.12.0/AndroidManifest.xml:22:5-20
+MERGED from [androidx.constraintlayout:constraintlayout:2.0.1] /Users/youngvictorjoseph/.gradle/caches/8.9/transforms/a5cf80fdb2b75a8cf4982b137d7fcfc2/transformed/constraintlayout-2.0.1/AndroidManifest.xml:9:5-20
+MERGED from [androidx.constraintlayout:constraintlayout:2.0.1] /Users/youngvictorjoseph/.gradle/caches/8.9/transforms/a5cf80fdb2b75a8cf4982b137d7fcfc2/transformed/constraintlayout-2.0.1/AndroidManifest.xml:9:5-20
+MERGED from [androidx.emoji2:emoji2:1.3.0] /Users/youngvictorjoseph/.gradle/caches/8.9/transforms/fa1c097aadb4e7b8d1a5c901a94a98a9/transformed/emoji2-1.3.0/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.emoji2:emoji2:1.3.0] /Users/youngvictorjoseph/.gradle/caches/8.9/transforms/fa1c097aadb4e7b8d1a5c901a94a98a9/transformed/emoji2-1.3.0/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.core:core:1.13.1] /Users/youngvictorjoseph/.gradle/caches/8.9/transforms/5c7e44742eb9956c4a35397f9a431609/transformed/core-1.13.1/AndroidManifest.xml:28:5-89
+MERGED from [androidx.core:core:1.13.1] /Users/youngvictorjoseph/.gradle/caches/8.9/transforms/5c7e44742eb9956c4a35397f9a431609/transformed/core-1.13.1/AndroidManifest.xml:28:5-89
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] /Users/youngvictorjoseph/.gradle/caches/8.9/transforms/c724260fd72577417350b0020eb9c761/transformed/lifecycle-process-2.6.2/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] /Users/youngvictorjoseph/.gradle/caches/8.9/transforms/c724260fd72577417350b0020eb9c761/transformed/lifecycle-process-2.6.2/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/youngvictorjoseph/.gradle/caches/8.9/transforms/3d24f32ed37e6190a67cd7ddc67da3ac/transformed/profileinstaller-1.3.1/AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/youngvictorjoseph/.gradle/caches/8.9/transforms/3d24f32ed37e6190a67cd7ddc67da3ac/transformed/profileinstaller-1.3.1/AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/youngvictorjoseph/.gradle/caches/8.9/transforms/b8ea1d1698d16ad644ff5eaa128b7b81/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/youngvictorjoseph/.gradle/caches/8.9/transforms/b8ea1d1698d16ad644ff5eaa128b7b81/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/youngvictorjoseph/.gradle/caches/8.9/transforms/095ada3f495d72ed061e879ee87e3a51/transformed/startup-runtime-1.1.1/AndroidManifest.xml:25:5-31:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/youngvictorjoseph/.gradle/caches/8.9/transforms/095ada3f495d72ed061e879ee87e3a51/transformed/startup-runtime-1.1.1/AndroidManifest.xml:25:5-31:19
+	android:extractNativeLibs
+		INJECTED from /Users/youngvictorjoseph/kilimahub-android/app/src/main/AndroidManifest.xml
+	android:appComponentFactory
+		ADDED from [androidx.core:core:1.13.1] /Users/youngvictorjoseph/.gradle/caches/8.9/transforms/5c7e44742eb9956c4a35397f9a431609/transformed/core-1.13.1/AndroidManifest.xml:28:18-86
+	android:label
+		ADDED from /Users/youngvictorjoseph/kilimahub-android/app/src/main/AndroidManifest.xml:8:7-32
+	android:usesCleartextTraffic
+		ADDED from /Users/youngvictorjoseph/kilimahub-android/app/src/main/AndroidManifest.xml:9:7-43
+activity#com.kilimahub.app.MainActivity
+ADDED from /Users/youngvictorjoseph/kilimahub-android/app/src/main/AndroidManifest.xml:11:5-19:16
+	android:exported
+		ADDED from /Users/youngvictorjoseph/kilimahub-android/app/src/main/AndroidManifest.xml:13:9-32
+	android:configChanges
+		ADDED from /Users/youngvictorjoseph/kilimahub-android/app/src/main/AndroidManifest.xml:14:9-70
+	android:name
+		ADDED from /Users/youngvictorjoseph/kilimahub-android/app/src/main/AndroidManifest.xml:12:9-37
+intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
+ADDED from /Users/youngvictorjoseph/kilimahub-android/app/src/main/AndroidManifest.xml:15:7-18:23
+action#android.intent.action.MAIN
+ADDED from /Users/youngvictorjoseph/kilimahub-android/app/src/main/AndroidManifest.xml:16:9-61
+	android:name
+		ADDED from /Users/youngvictorjoseph/kilimahub-android/app/src/main/AndroidManifest.xml:16:17-58
+category#android.intent.category.LAUNCHER
+ADDED from /Users/youngvictorjoseph/kilimahub-android/app/src/main/AndroidManifest.xml:17:9-69
+	android:name
+		ADDED from /Users/youngvictorjoseph/kilimahub-android/app/src/main/AndroidManifest.xml:17:19-66
+uses-sdk
+INJECTED from /Users/youngvictorjoseph/kilimahub-android/app/src/main/AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from /Users/youngvictorjoseph/kilimahub-android/app/src/main/AndroidManifest.xml
+INJECTED from /Users/youngvictorjoseph/kilimahub-android/app/src/main/AndroidManifest.xml
+MERGED from [androidx.databinding:viewbinding:8.7.2] /Users/youngvictorjoseph/.gradle/caches/8.9/transforms/45d6324915b6a8565cd83080c8cb83c4/transformed/viewbinding-8.7.2/AndroidManifest.xml:5:5-44
+MERGED from [androidx.databinding:viewbinding:8.7.2] /Users/youngvictorjoseph/.gradle/caches/8.9/transforms/45d6324915b6a8565cd83080c8cb83c4/transformed/viewbinding-8.7.2/AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.material:material:1.12.0] /Users/youngvictorjoseph/.gradle/caches/8.9/transforms/6b04817af137b7b1f134fe9f711c24c7/transformed/material-1.12.0/AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.material:material:1.12.0] /Users/youngvictorjoseph/.gradle/caches/8.9/transforms/6b04817af137b7b1f134fe9f711c24c7/transformed/material-1.12.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.appcompat:appcompat-resources:1.7.0] /Users/youngvictorjoseph/.gradle/caches/8.9/transforms/d791595e2cdcdb0282511f978a175c89/transformed/appcompat-resources-1.7.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.appcompat:appcompat-resources:1.7.0] /Users/youngvictorjoseph/.gradle/caches/8.9/transforms/d791595e2cdcdb0282511f978a175c89/transformed/appcompat-resources-1.7.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.constraintlayout:constraintlayout:2.0.1] /Users/youngvictorjoseph/.gradle/caches/8.9/transforms/a5cf80fdb2b75a8cf4982b137d7fcfc2/transformed/constraintlayout-2.0.1/AndroidManifest.xml:5:5-7:41
+MERGED from [androidx.constraintlayout:constraintlayout:2.0.1] /Users/youngvictorjoseph/.gradle/caches/8.9/transforms/a5cf80fdb2b75a8cf4982b137d7fcfc2/transformed/constraintlayout-2.0.1/AndroidManifest.xml:5:5-7:41
+MERGED from [androidx.appcompat:appcompat:1.7.0] /Users/youngvictorjoseph/.gradle/caches/8.9/transforms/8b5eceb36d8ca0f18a6f552c2dc1b6ea/transformed/appcompat-1.7.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.appcompat:appcompat:1.7.0] /Users/youngvictorjoseph/.gradle/caches/8.9/transforms/8b5eceb36d8ca0f18a6f552c2dc1b6ea/transformed/appcompat-1.7.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2-views-helper:1.3.0] /Users/youngvictorjoseph/.gradle/caches/8.9/transforms/4a35b959c60bb63779f9f19ea5affdca/transformed/emoji2-views-helper-1.3.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2-views-helper:1.3.0] /Users/youngvictorjoseph/.gradle/caches/8.9/transforms/4a35b959c60bb63779f9f19ea5affdca/transformed/emoji2-views-helper-1.3.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2:1.3.0] /Users/youngvictorjoseph/.gradle/caches/8.9/transforms/fa1c097aadb4e7b8d1a5c901a94a98a9/transformed/emoji2-1.3.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.emoji2:emoji2:1.3.0] /Users/youngvictorjoseph/.gradle/caches/8.9/transforms/fa1c097aadb4e7b8d1a5c901a94a98a9/transformed/emoji2-1.3.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.viewpager2:viewpager2:1.0.0] /Users/youngvictorjoseph/.gradle/caches/8.9/transforms/616db1017c4e6cb46f7ca2f21c7a817e/transformed/viewpager2-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.viewpager2:viewpager2:1.0.0] /Users/youngvictorjoseph/.gradle/caches/8.9/transforms/616db1017c4e6cb46f7ca2f21c7a817e/transformed/viewpager2-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.fragment:fragment:1.5.4] /Users/youngvictorjoseph/.gradle/caches/8.9/transforms/7b6109d95a51cd0158ce549373e6e4fd/transformed/fragment-1.5.4/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.fragment:fragment:1.5.4] /Users/youngvictorjoseph/.gradle/caches/8.9/transforms/7b6109d95a51cd0158ce549373e6e4fd/transformed/fragment-1.5.4/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.activity:activity:1.8.0] /Users/youngvictorjoseph/.gradle/caches/8.9/transforms/d5da08321113ea2f771fcca0b95814d8/transformed/activity-1.8.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity:1.8.0] /Users/youngvictorjoseph/.gradle/caches/8.9/transforms/d5da08321113ea2f771fcca0b95814d8/transformed/activity-1.8.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] /Users/youngvictorjoseph/.gradle/caches/8.9/transforms/8eb7b15ed736b36492a9d51e75cd4322/transformed/drawerlayout-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] /Users/youngvictorjoseph/.gradle/caches/8.9/transforms/8eb7b15ed736b36492a9d51e75cd4322/transformed/drawerlayout-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] /Users/youngvictorjoseph/.gradle/caches/8.9/transforms/55621cd90799cab2869004b7aa2a28eb/transformed/coordinatorlayout-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] /Users/youngvictorjoseph/.gradle/caches/8.9/transforms/55621cd90799cab2869004b7aa2a28eb/transformed/coordinatorlayout-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.transition:transition:1.5.0] /Users/youngvictorjoseph/.gradle/caches/8.9/transforms/bf8787d7c060da1ba931d1fa6c582ab1/transformed/transition-1.5.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.transition:transition:1.5.0] /Users/youngvictorjoseph/.gradle/caches/8.9/transforms/bf8787d7c060da1ba931d1fa6c582ab1/transformed/transition-1.5.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] /Users/youngvictorjoseph/.gradle/caches/8.9/transforms/910e5be15a71d6a230c50220316620bf/transformed/dynamicanimation-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] /Users/youngvictorjoseph/.gradle/caches/8.9/transforms/910e5be15a71d6a230c50220316620bf/transformed/dynamicanimation-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] /Users/youngvictorjoseph/.gradle/caches/8.9/transforms/5754a84092be85076b4f2328126e0408/transformed/vectordrawable-animated-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] /Users/youngvictorjoseph/.gradle/caches/8.9/transforms/5754a84092be85076b4f2328126e0408/transformed/vectordrawable-animated-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] /Users/youngvictorjoseph/.gradle/caches/8.9/transforms/8f04415bd0addb9e57826cc81adaad27/transformed/vectordrawable-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] /Users/youngvictorjoseph/.gradle/caches/8.9/transforms/8f04415bd0addb9e57826cc81adaad27/transformed/vectordrawable-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] /Users/youngvictorjoseph/.gradle/caches/8.9/transforms/e365c51d9ce0cc5dbe5cd9928b3417dc/transformed/legacy-support-core-utils-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] /Users/youngvictorjoseph/.gradle/caches/8.9/transforms/e365c51d9ce0cc5dbe5cd9928b3417dc/transformed/legacy-support-core-utils-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] /Users/youngvictorjoseph/.gradle/caches/8.9/transforms/2024fbf3de4f9addb48a49e4d679b626/transformed/loader-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] /Users/youngvictorjoseph/.gradle/caches/8.9/transforms/2024fbf3de4f9addb48a49e4d679b626/transformed/loader-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager:viewpager:1.0.0] /Users/youngvictorjoseph/.gradle/caches/8.9/transforms/ed15e255688ff8f60a98ea6f974d80ef/transformed/viewpager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager:viewpager:1.0.0] /Users/youngvictorjoseph/.gradle/caches/8.9/transforms/ed15e255688ff8f60a98ea6f974d80ef/transformed/viewpager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.recyclerview:recyclerview:1.1.0] /Users/youngvictorjoseph/.gradle/caches/8.9/transforms/098cd7e9d3c6e6d893af6a07d79bf120/transformed/recyclerview-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.recyclerview:recyclerview:1.1.0] /Users/youngvictorjoseph/.gradle/caches/8.9/transforms/098cd7e9d3c6e6d893af6a07d79bf120/transformed/recyclerview-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.customview:customview:1.1.0] /Users/youngvictorjoseph/.gradle/caches/8.9/transforms/333b8d1fa265c4a2afa4e0f79975faf2/transformed/customview-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.customview:customview:1.1.0] /Users/youngvictorjoseph/.gradle/caches/8.9/transforms/333b8d1fa265c4a2afa4e0f79975faf2/transformed/customview-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.core:core:1.13.1] /Users/youngvictorjoseph/.gradle/caches/8.9/transforms/5c7e44742eb9956c4a35397f9a431609/transformed/core-1.13.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core:1.13.1] /Users/youngvictorjoseph/.gradle/caches/8.9/transforms/5c7e44742eb9956c4a35397f9a431609/transformed/core-1.13.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] /Users/youngvictorjoseph/.gradle/caches/8.9/transforms/6867e7f5e2c2248cfceb4de66bae863b/transformed/savedstate-1.2.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] /Users/youngvictorjoseph/.gradle/caches/8.9/transforms/6867e7f5e2c2248cfceb4de66bae863b/transformed/savedstate-1.2.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.6.2] /Users/youngvictorjoseph/.gradle/caches/8.9/transforms/42c6e0479aa0d1c465fcd8e0c043ea5b/transformed/lifecycle-livedata-2.6.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.6.2] /Users/youngvictorjoseph/.gradle/caches/8.9/transforms/42c6e0479aa0d1c465fcd8e0c043ea5b/transformed/lifecycle-livedata-2.6.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.6.2] /Users/youngvictorjoseph/.gradle/caches/8.9/transforms/07e5c9e49bc323ae4e181c05cfc791c9/transformed/lifecycle-viewmodel-2.6.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.6.2] /Users/youngvictorjoseph/.gradle/caches/8.9/transforms/07e5c9e49bc323ae4e181c05cfc791c9/transformed/lifecycle-viewmodel-2.6.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] /Users/youngvictorjoseph/.gradle/caches/8.9/transforms/c724260fd72577417350b0020eb9c761/transformed/lifecycle-process-2.6.2/AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] /Users/youngvictorjoseph/.gradle/caches/8.9/transforms/c724260fd72577417350b0020eb9c761/transformed/lifecycle-process-2.6.2/AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.6.2] /Users/youngvictorjoseph/.gradle/caches/8.9/transforms/24da264773a199761a9c2676884c9905/transformed/lifecycle-livedata-core-2.6.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.6.2] /Users/youngvictorjoseph/.gradle/caches/8.9/transforms/24da264773a199761a9c2676884c9905/transformed/lifecycle-livedata-core-2.6.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.6.2] /Users/youngvictorjoseph/.gradle/caches/8.9/transforms/9ab04d5be89867d935555d5464ded6ae/transformed/lifecycle-runtime-2.6.2/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.6.2] /Users/youngvictorjoseph/.gradle/caches/8.9/transforms/9ab04d5be89867d935555d5464ded6ae/transformed/lifecycle-runtime-2.6.2/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.6.2] /Users/youngvictorjoseph/.gradle/caches/8.9/transforms/47e25105f52098a968666934e8c5632b/transformed/lifecycle-viewmodel-savedstate-2.6.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.6.2] /Users/youngvictorjoseph/.gradle/caches/8.9/transforms/47e25105f52098a968666934e8c5632b/transformed/lifecycle-viewmodel-savedstate-2.6.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core-ktx:1.13.1] /Users/youngvictorjoseph/.gradle/caches/8.9/transforms/f7e3b9c3fdeb61ccf95cfc35d2f0e52b/transformed/core-ktx-1.13.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-ktx:1.13.1] /Users/youngvictorjoseph/.gradle/caches/8.9/transforms/f7e3b9c3fdeb61ccf95cfc35d2f0e52b/transformed/core-ktx-1.13.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.4.0] /Users/youngvictorjoseph/.gradle/caches/8.9/transforms/03033e1b0db876100e66745cee6a9be8/transformed/annotation-experimental-1.4.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.4.0] /Users/youngvictorjoseph/.gradle/caches/8.9/transforms/03033e1b0db876100e66745cee6a9be8/transformed/annotation-experimental-1.4.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] /Users/youngvictorjoseph/.gradle/caches/8.9/transforms/d868e7fbe04bf6694ccba0a9f0a7bdc0/transformed/cursoradapter-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] /Users/youngvictorjoseph/.gradle/caches/8.9/transforms/d868e7fbe04bf6694ccba0a9f0a7bdc0/transformed/cursoradapter-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/youngvictorjoseph/.gradle/caches/8.9/transforms/3d24f32ed37e6190a67cd7ddc67da3ac/transformed/profileinstaller-1.3.1/AndroidManifest.xml:21:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/youngvictorjoseph/.gradle/caches/8.9/transforms/3d24f32ed37e6190a67cd7ddc67da3ac/transformed/profileinstaller-1.3.1/AndroidManifest.xml:21:5-44
+MERGED from [androidx.cardview:cardview:1.0.0] /Users/youngvictorjoseph/.gradle/caches/8.9/transforms/bdb7d5ea514636365a878d272beadd39/transformed/cardview-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.cardview:cardview:1.0.0] /Users/youngvictorjoseph/.gradle/caches/8.9/transforms/bdb7d5ea514636365a878d272beadd39/transformed/cardview-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] /Users/youngvictorjoseph/.gradle/caches/8.9/transforms/94f5b2764706082ecb519062ed4a31d7/transformed/interpolator-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] /Users/youngvictorjoseph/.gradle/caches/8.9/transforms/94f5b2764706082ecb519062ed4a31d7/transformed/interpolator-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/youngvictorjoseph/.gradle/caches/8.9/transforms/b8ea1d1698d16ad644ff5eaa128b7b81/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/youngvictorjoseph/.gradle/caches/8.9/transforms/b8ea1d1698d16ad644ff5eaa128b7b81/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/youngvictorjoseph/.gradle/caches/8.9/transforms/095ada3f495d72ed061e879ee87e3a51/transformed/startup-runtime-1.1.1/AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/youngvictorjoseph/.gradle/caches/8.9/transforms/095ada3f495d72ed061e879ee87e3a51/transformed/startup-runtime-1.1.1/AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.tracing:tracing:1.0.0] /Users/youngvictorjoseph/.gradle/caches/8.9/transforms/bc5f117fbbb1d16d6d0eaa7475c2b56f/transformed/tracing-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.tracing:tracing:1.0.0] /Users/youngvictorjoseph/.gradle/caches/8.9/transforms/bc5f117fbbb1d16d6d0eaa7475c2b56f/transformed/tracing-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /Users/youngvictorjoseph/.gradle/caches/8.9/transforms/3712571d65d64e1eb87ee7e905575a66/transformed/core-runtime-2.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /Users/youngvictorjoseph/.gradle/caches/8.9/transforms/3712571d65d64e1eb87ee7e905575a66/transformed/core-runtime-2.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.documentfile:documentfile:1.0.0] /Users/youngvictorjoseph/.gradle/caches/8.9/transforms/1d112b66492cfe67c04789b5f0ac5722/transformed/documentfile-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.documentfile:documentfile:1.0.0] /Users/youngvictorjoseph/.gradle/caches/8.9/transforms/1d112b66492cfe67c04789b5f0ac5722/transformed/documentfile-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] /Users/youngvictorjoseph/.gradle/caches/8.9/transforms/7f61d299550bc73fcac552beadf2cbca/transformed/localbroadcastmanager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] /Users/youngvictorjoseph/.gradle/caches/8.9/transforms/7f61d299550bc73fcac552beadf2cbca/transformed/localbroadcastmanager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.print:print:1.0.0] /Users/youngvictorjoseph/.gradle/caches/8.9/transforms/aadcfd977ad5216ea0cf771ea3a94f82/transformed/print-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.print:print:1.0.0] /Users/youngvictorjoseph/.gradle/caches/8.9/transforms/aadcfd977ad5216ea0cf771ea3a94f82/transformed/print-1.0.0/AndroidManifest.xml:20:5-44
+	android:targetSdkVersion
+		INJECTED from /Users/youngvictorjoseph/kilimahub-android/app/src/main/AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from /Users/youngvictorjoseph/kilimahub-android/app/src/main/AndroidManifest.xml
+provider#androidx.startup.InitializationProvider
+ADDED from [androidx.emoji2:emoji2:1.3.0] /Users/youngvictorjoseph/.gradle/caches/8.9/transforms/fa1c097aadb4e7b8d1a5c901a94a98a9/transformed/emoji2-1.3.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] /Users/youngvictorjoseph/.gradle/caches/8.9/transforms/c724260fd72577417350b0020eb9c761/transformed/lifecycle-process-2.6.2/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] /Users/youngvictorjoseph/.gradle/caches/8.9/transforms/c724260fd72577417350b0020eb9c761/transformed/lifecycle-process-2.6.2/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/youngvictorjoseph/.gradle/caches/8.9/transforms/3d24f32ed37e6190a67cd7ddc67da3ac/transformed/profileinstaller-1.3.1/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/youngvictorjoseph/.gradle/caches/8.9/transforms/3d24f32ed37e6190a67cd7ddc67da3ac/transformed/profileinstaller-1.3.1/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/youngvictorjoseph/.gradle/caches/8.9/transforms/095ada3f495d72ed061e879ee87e3a51/transformed/startup-runtime-1.1.1/AndroidManifest.xml:26:9-30:34
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/youngvictorjoseph/.gradle/caches/8.9/transforms/095ada3f495d72ed061e879ee87e3a51/transformed/startup-runtime-1.1.1/AndroidManifest.xml:26:9-30:34
+	tools:node
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /Users/youngvictorjoseph/.gradle/caches/8.9/transforms/fa1c097aadb4e7b8d1a5c901a94a98a9/transformed/emoji2-1.3.0/AndroidManifest.xml:28:13-31
+	android:authorities
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /Users/youngvictorjoseph/.gradle/caches/8.9/transforms/fa1c097aadb4e7b8d1a5c901a94a98a9/transformed/emoji2-1.3.0/AndroidManifest.xml:26:13-68
+	android:exported
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /Users/youngvictorjoseph/.gradle/caches/8.9/transforms/fa1c097aadb4e7b8d1a5c901a94a98a9/transformed/emoji2-1.3.0/AndroidManifest.xml:27:13-37
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /Users/youngvictorjoseph/.gradle/caches/8.9/transforms/fa1c097aadb4e7b8d1a5c901a94a98a9/transformed/emoji2-1.3.0/AndroidManifest.xml:25:13-67
+meta-data#androidx.emoji2.text.EmojiCompatInitializer
+ADDED from [androidx.emoji2:emoji2:1.3.0] /Users/youngvictorjoseph/.gradle/caches/8.9/transforms/fa1c097aadb4e7b8d1a5c901a94a98a9/transformed/emoji2-1.3.0/AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /Users/youngvictorjoseph/.gradle/caches/8.9/transforms/fa1c097aadb4e7b8d1a5c901a94a98a9/transformed/emoji2-1.3.0/AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /Users/youngvictorjoseph/.gradle/caches/8.9/transforms/fa1c097aadb4e7b8d1a5c901a94a98a9/transformed/emoji2-1.3.0/AndroidManifest.xml:30:17-75
+permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.1] /Users/youngvictorjoseph/.gradle/caches/8.9/transforms/5c7e44742eb9956c4a35397f9a431609/transformed/core-1.13.1/AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.13.1] /Users/youngvictorjoseph/.gradle/caches/8.9/transforms/5c7e44742eb9956c4a35397f9a431609/transformed/core-1.13.1/AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.13.1] /Users/youngvictorjoseph/.gradle/caches/8.9/transforms/5c7e44742eb9956c4a35397f9a431609/transformed/core-1.13.1/AndroidManifest.xml:23:9-81
+permission#com.kilimahub.app.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.1] /Users/youngvictorjoseph/.gradle/caches/8.9/transforms/5c7e44742eb9956c4a35397f9a431609/transformed/core-1.13.1/AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.13.1] /Users/youngvictorjoseph/.gradle/caches/8.9/transforms/5c7e44742eb9956c4a35397f9a431609/transformed/core-1.13.1/AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.13.1] /Users/youngvictorjoseph/.gradle/caches/8.9/transforms/5c7e44742eb9956c4a35397f9a431609/transformed/core-1.13.1/AndroidManifest.xml:23:9-81
+uses-permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.1] /Users/youngvictorjoseph/.gradle/caches/8.9/transforms/5c7e44742eb9956c4a35397f9a431609/transformed/core-1.13.1/AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.13.1] /Users/youngvictorjoseph/.gradle/caches/8.9/transforms/5c7e44742eb9956c4a35397f9a431609/transformed/core-1.13.1/AndroidManifest.xml:26:22-94
+uses-permission#com.kilimahub.app.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.1] /Users/youngvictorjoseph/.gradle/caches/8.9/transforms/5c7e44742eb9956c4a35397f9a431609/transformed/core-1.13.1/AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.13.1] /Users/youngvictorjoseph/.gradle/caches/8.9/transforms/5c7e44742eb9956c4a35397f9a431609/transformed/core-1.13.1/AndroidManifest.xml:26:22-94
+meta-data#androidx.lifecycle.ProcessLifecycleInitializer
+ADDED from [androidx.lifecycle:lifecycle-process:2.6.2] /Users/youngvictorjoseph/.gradle/caches/8.9/transforms/c724260fd72577417350b0020eb9c761/transformed/lifecycle-process-2.6.2/AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.lifecycle:lifecycle-process:2.6.2] /Users/youngvictorjoseph/.gradle/caches/8.9/transforms/c724260fd72577417350b0020eb9c761/transformed/lifecycle-process-2.6.2/AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.lifecycle:lifecycle-process:2.6.2] /Users/youngvictorjoseph/.gradle/caches/8.9/transforms/c724260fd72577417350b0020eb9c761/transformed/lifecycle-process-2.6.2/AndroidManifest.xml:30:17-78
+meta-data#androidx.profileinstaller.ProfileInstallerInitializer
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/youngvictorjoseph/.gradle/caches/8.9/transforms/3d24f32ed37e6190a67cd7ddc67da3ac/transformed/profileinstaller-1.3.1/AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/youngvictorjoseph/.gradle/caches/8.9/transforms/3d24f32ed37e6190a67cd7ddc67da3ac/transformed/profileinstaller-1.3.1/AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/youngvictorjoseph/.gradle/caches/8.9/transforms/3d24f32ed37e6190a67cd7ddc67da3ac/transformed/profileinstaller-1.3.1/AndroidManifest.xml:30:17-85
+receiver#androidx.profileinstaller.ProfileInstallReceiver
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/youngvictorjoseph/.gradle/caches/8.9/transforms/3d24f32ed37e6190a67cd7ddc67da3ac/transformed/profileinstaller-1.3.1/AndroidManifest.xml:34:9-52:20
+	android:enabled
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/youngvictorjoseph/.gradle/caches/8.9/transforms/3d24f32ed37e6190a67cd7ddc67da3ac/transformed/profileinstaller-1.3.1/AndroidManifest.xml:37:13-35
+	android:exported
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/youngvictorjoseph/.gradle/caches/8.9/transforms/3d24f32ed37e6190a67cd7ddc67da3ac/transformed/profileinstaller-1.3.1/AndroidManifest.xml:38:13-36
+	android:permission
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/youngvictorjoseph/.gradle/caches/8.9/transforms/3d24f32ed37e6190a67cd7ddc67da3ac/transformed/profileinstaller-1.3.1/AndroidManifest.xml:39:13-57
+	android:directBootAware
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/youngvictorjoseph/.gradle/caches/8.9/transforms/3d24f32ed37e6190a67cd7ddc67da3ac/transformed/profileinstaller-1.3.1/AndroidManifest.xml:36:13-44
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/youngvictorjoseph/.gradle/caches/8.9/transforms/3d24f32ed37e6190a67cd7ddc67da3ac/transformed/profileinstaller-1.3.1/AndroidManifest.xml:35:13-76
+intent-filter#action:name:androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/youngvictorjoseph/.gradle/caches/8.9/transforms/3d24f32ed37e6190a67cd7ddc67da3ac/transformed/profileinstaller-1.3.1/AndroidManifest.xml:40:13-42:29
+action#androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/youngvictorjoseph/.gradle/caches/8.9/transforms/3d24f32ed37e6190a67cd7ddc67da3ac/transformed/profileinstaller-1.3.1/AndroidManifest.xml:41:17-91
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/youngvictorjoseph/.gradle/caches/8.9/transforms/3d24f32ed37e6190a67cd7ddc67da3ac/transformed/profileinstaller-1.3.1/AndroidManifest.xml:41:25-88
+intent-filter#action:name:androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/youngvictorjoseph/.gradle/caches/8.9/transforms/3d24f32ed37e6190a67cd7ddc67da3ac/transformed/profileinstaller-1.3.1/AndroidManifest.xml:43:13-45:29
+action#androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/youngvictorjoseph/.gradle/caches/8.9/transforms/3d24f32ed37e6190a67cd7ddc67da3ac/transformed/profileinstaller-1.3.1/AndroidManifest.xml:44:17-85
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/youngvictorjoseph/.gradle/caches/8.9/transforms/3d24f32ed37e6190a67cd7ddc67da3ac/transformed/profileinstaller-1.3.1/AndroidManifest.xml:44:25-82
+intent-filter#action:name:androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/youngvictorjoseph/.gradle/caches/8.9/transforms/3d24f32ed37e6190a67cd7ddc67da3ac/transformed/profileinstaller-1.3.1/AndroidManifest.xml:46:13-48:29
+action#androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/youngvictorjoseph/.gradle/caches/8.9/transforms/3d24f32ed37e6190a67cd7ddc67da3ac/transformed/profileinstaller-1.3.1/AndroidManifest.xml:47:17-88
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/youngvictorjoseph/.gradle/caches/8.9/transforms/3d24f32ed37e6190a67cd7ddc67da3ac/transformed/profileinstaller-1.3.1/AndroidManifest.xml:47:25-85
+intent-filter#action:name:androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/youngvictorjoseph/.gradle/caches/8.9/transforms/3d24f32ed37e6190a67cd7ddc67da3ac/transformed/profileinstaller-1.3.1/AndroidManifest.xml:49:13-51:29
+action#androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/youngvictorjoseph/.gradle/caches/8.9/transforms/3d24f32ed37e6190a67cd7ddc67da3ac/transformed/profileinstaller-1.3.1/AndroidManifest.xml:50:17-95
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/youngvictorjoseph/.gradle/caches/8.9/transforms/3d24f32ed37e6190a67cd7ddc67da3ac/transformed/profileinstaller-1.3.1/AndroidManifest.xml:50:25-92
